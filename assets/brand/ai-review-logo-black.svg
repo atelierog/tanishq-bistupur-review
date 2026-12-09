@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 360" role="img" aria-labelledby="title desc">
+  <title id="title">AI-Review</title><desc id="desc">Black AR monogram and AI-REVIEW wordmark.</desc>
+  <g fill="#000">
+    <path d="M38 302 170 42h58l132 260h-72l-32-66H140l-33 66H38Zm132-124h57l-29-59-28 59Z"/>
+    <path d="M294 42h126c72 0 116 37 116 98 0 47-27 78-72 91l80 71h-91l-68-64h-27v64h-64V42Zm64 57v84h58c37 0 56-14 56-42s-19-42-56-42h-58Z"/>
+  </g>
+  <path d="M590 34v292" stroke="#000" stroke-width="7"/>
+  <text x="660" y="235" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" letter-spacing="-5">AI-REVIEW</text>
+</svg>
